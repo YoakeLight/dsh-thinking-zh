@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="中文思考">
+  <rect x="4.5" y="4.5" width="27" height="27" rx="5" fill="none" stroke="#1f6feb" stroke-width="3"/>
+  <g fill="none" stroke="#1f6feb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="12.5" y="12.5" width="11" height="11"/>
+    <line x1="18" y1="9" x2="18" y2="27"/>
+  </g>
+  <circle cx="26" cy="12" r="2.5" fill="#ffd166"/>
+</svg>
