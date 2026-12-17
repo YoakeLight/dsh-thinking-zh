@@ -1,8 +1,8 @@
 {
   "name": "dsh-thinking-zh",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
-  "description": "中文思考插件：注入「用简体中文思考」规则并在每轮追加中文锚点。",
+  "description": "中文思考插件：注入简体中文思考规则，并在每轮第一步追加中文锚点消息。",
   "author": "YoakeLight",
   "license": "MIT",
   "type": "module",
@@ -18,6 +18,6 @@
     "LICENSE",
     "icon.svg"
   ],
-  "engines": { "dsh": ">=0.2.2-rc.5" },
+  "engines": { "dsh": ">=0.3.0-rc.3" },
   "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
 }
